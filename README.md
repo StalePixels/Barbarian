@@ -1,4 +1,4 @@
-# Barbarian
+# Barbarian Enhancer
 
 An enhancer for the ZX Spectrum Next of Barbarian: The Ultimate Warrior, the sword fighting game by Palace Software, 1987. The rules, the speed, the controls and the sounds are those of the Spectrum game. The pictures have 256 colours, the fighters are hardware sprites, and they move at the full frame rate. Both sides of the tape are in one program.
 
@@ -7,6 +7,16 @@ Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The title screen"> <img src="docs/screenshots/desert.png" width="256" height="192" alt="Two swords meet in the desert"> <img src="docs/screenshots/beheading.png" width="256" height="192" alt="A head flies through the dungeon">
 
 The program has nothing of the original in it. It reads the game's data from the two original tape files, which must be yours to use.
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Barbarian Enhancer](https://spun.nextbestnetwork.com/catalogue/y621zj). On a Next with SPUN:
+
+```
+.spun get y621zj
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/y621zj/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/barbarian](https://www.stalepixels.com/dev/spooge/barbarian/).
 
 ## Play
 
